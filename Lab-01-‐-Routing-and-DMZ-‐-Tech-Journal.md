@@ -1,7 +1,7 @@
-#vyos commands
+# vyos commands
 
 ##basic commands
-- `configure to enter configure mode
+- `configure to enter configure mode`
 - `commit` applies changes
 - `save` saves changes
 - `exit` exits configure mode
