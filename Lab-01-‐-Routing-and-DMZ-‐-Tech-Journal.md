@@ -31,3 +31,6 @@
 - rsyslog installed on client (`sudo dnf install rsyslog -y`)
 - `sudo touch /etc/rsyslog.d/sec350.conf` and add line "user.notice @172.16.50.5"
 - `sudo systemctl restart rsyslog`
+
+# net diagram
+![error](https://drive.google.com/file/d/1H7JzIi5RNFWvvDg9vI-SEgiRVnXCW4DV/view?usp=sharing)
