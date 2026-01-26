@@ -33,4 +33,4 @@
 - `sudo systemctl restart rsyslog`
 
 # net diagram
-![error](https://drive.google.com/file/d/1H7JzIi5RNFWvvDg9vI-SEgiRVnXCW4DV/view?usp=sharing)
+<img width="361" height="711" alt="netdiagram1" src="https://github.com/user-attachments/assets/4276e55d-7994-4142-9d2b-6824e31f33fc" />
